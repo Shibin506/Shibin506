@@ -7,7 +7,7 @@ Hands-on experience in AI/ML, full-stack and cloud backend engineering, from shi
 </p>
 
 <p align="center">
-AI/ML &amp; Software Engineer Intern @ <b>LinkedIn</b> &nbsp;·&nbsp; ex-Software Engineer @ <b>Accenture</b> &nbsp;·&nbsp; M.S. Applied Data Intelligence @ <b>San José State University</b> (Dec 2026) &nbsp;·&nbsp; San Francisco Bay Area, CA
+AI/ML &amp; Software Engineer Intern @ <b>LinkedIn</b> &nbsp;·&nbsp; ex-Software Engineer @ <b>Accenture</b> &nbsp;·&nbsp; M.S. Applied Data Intelligence @ <b>San José State University</b> (May 2027) &nbsp;·&nbsp; San Francisco Bay Area, CA
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@ AI/ML &amp; Software Engineer Intern @ <b>LinkedIn</b> &nbsp;·&nbsp; ex-Softwar
   <a href="https://shibin-portfolio-steel.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 </p>
 
-<p align="center"><i>Open to new-grad Software Engineering roles · MS graduating December 2026</i></p>
+<p align="center"><i>Open to new-grad Software Engineering roles · MS graduating May 2027</i></p>
 
 ---
 
@@ -146,7 +146,7 @@ Contributor to **[rocketride-org/rocketride-server](https://github.com/rocketrid
 
 ## Education
 
-🎓 **M.S. Applied Data Intelligence**, San José State University · *Jan 2025 – Dec 2026 (expected)* · GPA 3.5
+🎓 **M.S. Applied Data Intelligence**, San José State University · *Jan 2025 – May 2027 (expected)* · GPA 3.5
 <br/>Coursework: Distributed Systems · Database Management · Algorithms · Cloud Infrastructure · Machine Learning
 
 ---
@@ -155,4 +155,4 @@ Contributor to **[rocketride-org/rocketride-server](https://github.com/rocketrid
 
 📫 **shibinbiji2@gmail.com** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/shibin-biji-593228183/) &nbsp;·&nbsp; [Portfolio](https://shibin-portfolio-steel.vercel.app/) &nbsp;·&nbsp; San Francisco Bay Area, CA
 
-**Open to new-grad Software Engineering roles (AI/ML, full-stack, backend) · MS graduating December 2026.**
+**Open to new-grad Software Engineering roles (AI/ML, full-stack, backend) · MS graduating May 2027.**
